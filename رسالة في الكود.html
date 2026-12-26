@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>رسالة طالبات المتوسط والثانوي – من المعلمة خزماء الشهراني</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Tajawal:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#061323;--panel:#0b1d32;--panel2:#0e243d;--line:#1b3854;--text:#eaf4ff;--muted:#91a9c2;--accent:#55d8ff;--accent2:#a6efff;--glow:rgba(85,216,255,.22);--code:#bfeeff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#16375a 0,transparent 55%),linear-gradient(rgba(70,139,190,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(70,139,190,.055) 1px,transparent 1px),var(--bg);background-size:auto,28px 28px,28px 28px,auto;color:var(--text);font-family:'Tajawal',sans-serif;min-height:100vh}
+body.high{--accent:#ff82c6;--accent2:#ffc2e2;--glow:rgba(255,130,198,.2);--code:#ffd2e9}
+header{max-width:1180px;margin:auto;padding:28px 22px 16px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font:12px 'IBM Plex Mono';letter-spacing:.08em}
+.live{display:flex;align-items:center;gap:8px}.dot{width:8px;height:8px;border-radius:50%;background:#4be2a0;box-shadow:0 0 12px #4be2a0}
+.hero{text-align:center;padding:32px 10px 24px;position:relative}.chip{width:64px;height:64px;margin:0 auto 17px;border:1px solid var(--accent);border-radius:18px;display:grid;place-items:center;color:var(--accent);font-size:29px;box-shadow:0 0 32px var(--glow);position:relative;background:#0a1b2d}.chip:before,.chip:after{content:"";position:absolute;width:18px;height:1px;background:var(--accent);top:50%}.chip:before{right:-19px}.chip:after{left:-19px}
+h1{font-size:clamp(25px,4vw,42px);margin:0;font-weight:900;line-height:1.45}.hero p{color:var(--muted);margin:8px 0 0;font-size:15px}.teacher{color:var(--accent);font-weight:800}
+.circuit{height:26px;max-width:800px;margin:20px auto 0;border-top:1px solid var(--line);position:relative}.circuit:before,.circuit:after{content:"";position:absolute;top:-5px;width:9px;height:9px;border:1px solid var(--accent);background:var(--bg);border-radius:50%}.circuit:before{right:18%}.circuit:after{left:18%}
+main{max-width:1100px;margin:auto;padding:0 22px 45px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 auto 22px;max-width:640px}.tab{border:1px solid var(--line);background:rgba(10,28,47,.85);color:var(--muted);border-radius:15px;padding:15px 18px;font:700 17px 'Tajawal';cursor:pointer;transition:.2s}.tab span{display:block;font:11px 'IBM Plex Mono';margin-top:4px;opacity:.8}.tab.active{color:var(--text);border-color:var(--accent);box-shadow:0 0 25px var(--glow),inset 0 0 20px var(--glow);background:linear-gradient(120deg,rgba(25,62,89,.8),rgba(11,29,50,.9))}
+.workspace{border:1px solid var(--line);border-radius:20px;background:rgba(8,24,41,.94);overflow:hidden;box-shadow:0 22px 70px #0005}.workspace-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;background:#0d2137;border-bottom:1px solid var(--line)}.window-dots{display:flex;gap:6px}.window-dots i{width:9px;height:9px;border-radius:50%;background:#ff6e79}.window-dots i:nth-child(2){background:#ffc85b}.window-dots i:nth-child(3){background:#4dd69a}.filename{direction:ltr;font:600 13px 'IBM Plex Mono';color:var(--accent)}.workspace-tag{font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns: minmax(0,1.25fr) minmax(270px,.75fr);gap:0}.editor-wrap{border-left:1px solid var(--line);min-width:0}.editor-title{padding:12px 17px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}.editor{display:flex;min-height:330px;background:#071523;direction:ltr;overflow:auto;font:13px/1.9 'IBM Plex Mono',monospace}.numbers{padding:16px 12px;color:#49627c;text-align:right;user-select:none;border-right:1px solid #142b40;white-space:pre}.code{padding:16px 18px;color:var(--code);white-space:pre;min-width:max-content}.kw{color:#c99bff}.str{color:#a8e6a0}.num{color:#ffc777}.comment{color:#6e8ba6}.side{padding:18px;display:flex;flex-direction:column;gap:14px}.side h3{margin:0;font-size:15px}.hint{color:var(--muted);font-size:13px;line-height:1.8;margin:0}.run{border:0;border-radius:12px;background:var(--accent);color:#061323;font:900 16px 'Tajawal';padding:14px 18px;cursor:pointer;box-shadow:0 0 24px var(--glow);transition:.18s}.run:hover{transform:translateY(-2px);filter:brightness(1.08)}.run:active{transform:translateY(0)}.run:focus-visible,.tab:focus-visible{outline:3px solid white;outline-offset:3px}.status{font:11px 'IBM Plex Mono';color:#73dca9;display:flex;align-items:center;gap:7px}.terminal{background:#030b14;border:1px solid #18334d;border-radius:12px;min-height:165px;padding:14px;direction:ltr;text-align:left;font:12px/1.9 'IBM Plex Mono';color:#9eb6cb;overflow:auto}.terminal-head{display:flex;justify-content:space-between;color:#6f8ba6;border-bottom:1px solid #172d41;padding-bottom:8px;margin-bottom:9px}.terminal-output{color:#a9efbd;white-space:pre-wrap;direction:rtl;text-align:right;font:600 15px/2 'Tajawal'}.terminal-output .signature{color:var(--accent);font-weight:800}.browser{display:none;background:#f7fbff;color:#1a2b3d;border-radius:12px;min-height:260px;overflow:hidden;border:1px solid #d6e4ef}.browser-bar{height:35px;background:#eaf0f6;display:flex;align-items:center;padding:0 10px;gap:7px}.browser-bar i{width:7px;height:7px;background:#a8b6c4;border-radius:50%}.address{direction:ltr;margin:auto;background:#fff;border:1px solid #dce5ed;border-radius:5px;padding:3px 22px;color:#8191a1;font:10px 'IBM Plex Mono'}.browser-content{padding:25px 20px;text-align:center}.browser-content h2{font-size:24px;color:#274b72;margin:0 0 17px}.browser-content p{font-size:17px;line-height:2;margin:7px 0;color:#40566d}.browser-content .closing{color:#bf4f8c;font-weight:800;margin-top:20px}.footer{text-align:center;color:#7189a2;font-size:12px;margin-top:20px}.footer b{color:var(--accent)}.toast{min-height:18px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.editor-wrap{border-left:0;border-bottom:1px solid var(--line)}.side{padding:16px}.editor{min-height:280px}.topline{font-size:10px}.workspace-head{padding:13px}.tab{font-size:15px;padding:13px 8px}}
+@media(max-width:390px){header{padding-inline:14px}main{padding-inline:12px}.hero{padding-top:23px}.tab{font-size:14px}.code{font-size:11px;padding-inline:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="topline"><span>EDU / DIGITAL LAB</span><span class="live"><i class="dot"></i> SYSTEM ONLINE</span></div>
+ <section class="hero">
+  <div class="chip">⌘</div>
+  <h1>رسالة طالبات المتوسط والثانوي</h1>
+  <p>مختبر صغير للكلمات الكبيرة… شغّلي الكود واكتشفي رسالتكِ.</p>
+  <div class="teacher">من المعلمة خزماء الشهراني</div>
+  <div class="circuit"></div>
+ </section>
+</header>
+<main>
+ <div class="tabs" role="tablist" aria-label="اختيار المرحلة">
+  <button class="tab active" id="middleTab" role="tab" aria-selected="true" aria-controls="workspace">المتوسط – Python<span>PYTHON / TERMINAL</span></button>
+  <button class="tab" id="highTab" role="tab" aria-selected="false" aria-controls="workspace">الثانوي – HTML<span>HTML / BROWSER</span></button>
+ </div>
+ <section class="workspace" id="workspace">
+  <div class="workspace-head"><div class="window-dots"><i></i><i></i><i></i></div><div class="filename" id="fileName">main.py</div><div class="workspace-tag" id="workspaceTag">PYTHON ENVIRONMENT</div></div>
+  <div class="layout">
+   <div class="editor-wrap">
+    <div class="editor-title"><span>✦ محرر الأكواد</span><span id="langLabel">Python 3</span></div>
+    <div class="editor"><div class="numbers" id="lineNumbers">1
+2
+3
+4
+5
+6
+7</div><div class="code" id="codeArea"></div></div>
+   </div>
+   <aside class="side">
+    <h3 id="sideTitle">شغّلي رسالتكِ في الطرفية</h3>
+    <p class="hint" id="sideHint">اضغطي زر التشغيل لتشاهدي مخرجات البرنامج كما تظهر في نافذة Terminal.</p>
+    <button class="run" id="runButton">▶ تشغيل الكود</button>
+    <div class="status"><i class="dot"></i><span id="statusText">READY TO RUN</span></div>
+    <div id="terminalPanel">
+     <div class="terminal"><div class="terminal-head"><span>TERMINAL</span><span>bash — local</span></div><div id="terminalOutput" class="terminal-output">بانتظار تشغيل البرنامج…</div></div>
+    </div>
+    <div id="browserPanel" class="browser">
+     <div class="browser-bar"><i></i><i></i><i></i><span class="address">local-preview / index.html</span></div>
+     <div class="browser-content" id="browserContent"><p>اضغطي تشغيل الكود لعرض صفحة الرسالة هنا.</p></div>
+    </div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+   </aside>
+  </div>
+ </section>
+ <div class="footer">صُمّم بحب للتعلّم والإبداع <b>✦ خزماء الشهراني</b></div>
+</main>
+<script>
+const pythonLines = [
+ ['kw','fear'],['plain',' = '],['num','0'],['plain','\\n'],
+ ['kw','success'],['plain',' = '],['num','100'],['plain','\\n'],
+ ['kw','print'],['plain','('],['str','“اللهم اجعل خوفهم”'],['plain',', '],['kw','fear'],['plain',')\\n'],
+ ['kw','print'],['plain','('],['str','“واجعل نجاحهم”'],['plain',', '],['kw','success'],['plain',')\\n'],
+ ['kw','print'],['plain','('],['str','“واحذف من دربهم كل Error”'],['plain',')\\n'],
+ ['kw','print'],['plain','('],['str','“واطبع الفرح في قلوبهم”'],['plain',')\\n'],
+ ['kw','print'],['plain','('],['str','“قلبي معكم ودعواتي ترافقكم”'],['plain',')\\n'],
+ ['kw','print'],['plain','('],['str','“تحيات المعلمة خزماء الشهراني”'],['plain',')']
+];
+const pythonCode = `<span class="kw">fear</span> = <span class="num">0</span>
+<span class="kw">success</span> = <span class="num">100</span>
+<span class="kw">print</span>(<span class="str">“اللهم اجعل خوفهم”</span>, fear)
+<span class="kw">print</span>(<span class="str">“واجعل نجاحهم”</span>, success)
+<span class="kw">print</span>(<span class="str">“واحذف من دربهم كل Error”</span>)
+<span class="kw">print</span>(<span class="str">“واطبع الفرح في قلوبهم”</span>)
+<span class="kw">print</span>(<span class="str">“قلبي معكم ودعواتي ترافقكم”</span>)
+<span class="kw">print</span>(<span class="str">“تحيات المعلمة خزماء الشهراني”</span>)`;
+const htmlCode = `<span class="comment">&lt;!-- رسالة من القلب --&gt;</span>
+<span class="kw">&lt;main</span> <span class="str">dir="rtl" lang="ar"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;h1&gt;</span>أنتم العنوان الرئيسي<span class="kw">&lt;/h1&gt;</span>
+  <span class="kw">&lt;p&gt;</span>وما الاختبار إلا فترة عابرة<span class="kw">&lt;/p&gt;</span>
+  <span class="kw">&lt;p&gt;</span>اللهم افتح لهم كل باب مغلق<span class="kw">&lt;/p&gt;</span>
+  <span class="kw">&lt;p&gt;</span>واجعل ختام صفحتهم فرحًا ونجاحًا<span class="kw">&lt;/p&gt;</span>
+  <span class="kw">&lt;p&gt;</span>قلبي معكم ودعواتي ترافقكم<span class="kw">&lt;/p&gt;</span>
+  <span class="kw">&lt;footer&gt;</span>تحيات المعلمة خزماء الشهراني<span class="kw">&lt;/footer&gt;</span>
+<span class="kw">&lt;/main&gt;</span>`;
+let current = 'middle';
+const $ = id => document.getElementById(id);
+function selectStage(stage){
+ current=stage; const isHigh=stage==='high';
+ document.body.classList.toggle('high',isHigh);
+ $('middleTab').classList.toggle('active',!isHigh); $('highTab').classList.toggle('active',isHigh);
+ $('middleTab').setAttribute('aria-selected',String(!isHigh)); $('highTab').setAttribute('aria-selected',String(isHigh));
+ $('fileName').textContent=isHigh?'index.html':'main.py';
+ $('workspaceTag').textContent=isHigh?'HTML / BROWSER ENVIRONMENT':'PYTHON ENVIRONMENT';
+ $('langLabel').textContent=isHigh?'HTML5':'Python 3';
+ $('codeArea').innerHTML=isHigh?htmlCode:pythonCode;
+ $('lineNumbers').textContent=isHigh?'1\\n2\\n3\\n4\\n5\\n6\\n7\\n8':'1\\n2\\n3\\n4\\n5\\n6\\n7\\n8';
+ $('sideTitle').textContent=isHigh?'شاهدي صفحة رسالتكِ في المتصفح':'شغّلي رسالتكِ في الطرفية';
+ $('sideHint').textContent=isHigh?'اضغطي زر التشغيل لعرض صفحة HTML مباشرة في نافذة Browser.':'اضغطي زر التشغيل لتشاهدي مخرجات البرنامج كما تظهر في نافذة Terminal.';
+ $('terminalPanel').style.display=isHigh?'none':'block'; $('browserPanel').style.display=isHigh?'block':'none';
+ $('statusText').textContent='READY TO RUN'; $('toast').textContent='';
+ $('terminalOutput').textContent='بانتظار تشغيل البرنامج…';
+ $('browserContent').innerHTML='<p>اضغطي تشغيل الكود لعرض صفحة الرسالة هنا.</p>';
+}
+$('middleTab').addEventListener('click',()=>selectStage('middle'));
+$('highTab').addEventListener('click',()=>selectStage('high'));
+$('runButton').addEventListener('click',()=>{
+ $('statusText').textContent='RUNNING…'; $('toast').textContent='';
+ const btn=$('runButton'); btn.disabled=true; btn.textContent='⏳ جارٍ التشغيل…';
+ setTimeout(()=>{
+  if(current==='middle'){
+   const output=['اللهم اجعل خوفهم 0','واجعل نجاحهم 100','واحذف من دربهم كل Error','واطبع الفرح في قلوبهم','قلبي معكم ودعواتي ترافقكم','تحيات المعلمة خزماء الشهراني'];
+   $('terminalOutput').innerHTML=output.map((line,i)=>i===5?`<span class="signature">${line}</span>`:line).join('\\n');
+  }else{
+   $('browserContent').innerHTML='<h2>أنتم العنوان الرئيسي</h2><p>وما الاختبار إلا فترة عابرة</p><p>اللهم افتح لهم كل باب مغلق</p><p>واجعل ختام صفحتهم فرحًا ونجاحًا</p><p>قلبي معكم ودعواتي ترافقكم</p><p class="closing">تحيات المعلمة خزماء الشهراني</p>';
+  }
+  $('statusText').textContent='✓ EXECUTION COMPLETE'; btn.disabled=false; btn.textContent='▶ تشغيل الكود';
+ },450);
+});
+selectStage('middle');
+</script>
+</body>
+</html>

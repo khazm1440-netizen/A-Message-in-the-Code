@@ -108,7 +108,7 @@ function selectStage(stage){
  $('workspaceTag').textContent=isHigh?'HTML / BROWSER ENVIRONMENT':'PYTHON ENVIRONMENT';
  $('langLabel').textContent=isHigh?'HTML5':'Python 3';
  $('codeArea').innerHTML=isHigh?htmlCode:pythonCode;
- $('lineNumbers').textContent=isHigh?'1\n2\n3\n4\n5\n6\n7\n8':'1\n2\n3\n4\n5\n6\n7\n8';
+$('lineNumbers').textContent='1\n2\n3\n4\n5\n6\n7\n8';
  $('sideTitle').textContent=isHigh?'شاهدي صفحة رسالتكِ في المتصفح':'شغّلي رسالتكِ في الطرفية';
  $('sideHint').textContent=isHigh?'اضغطي زر التشغيل لعرض صفحة HTML مباشرة في نافذة Browser.':'اضغطي زر التشغيل لتشاهدي مخرجات البرنامج كما تظهر في نافذة Terminal.';
  $('terminalPanel').style.display=isHigh?'none':'block'; $('browserPanel').style.display=isHigh?'block':'none';

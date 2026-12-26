@@ -108,7 +108,7 @@ function selectStage(stage){
  $('workspaceTag').textContent=isHigh?'HTML / BROWSER ENVIRONMENT':'PYTHON ENVIRONMENT';
  $('langLabel').textContent=isHigh?'HTML5':'Python 3';
  $('codeArea').innerHTML=isHigh?htmlCode:pythonCode;
- $('lineNumbers').textContent=isHigh?'1\\n2\\n3\\n4\\n5\\n6\\n7\\n8':'1\\n2\\n3\\n4\\n5\\n6\\n7\\n8';
+ $('lineNumbers').textContent=isHigh?'1\n2\n3\n4\n5\n6\n7\n8':'1\n2\n3\n4\n5\n6\n7\n8';
  $('sideTitle').textContent=isHigh?'شاهدي صفحة رسالتكِ في المتصفح':'شغّلي رسالتكِ في الطرفية';
  $('sideHint').textContent=isHigh?'اضغطي زر التشغيل لعرض صفحة HTML مباشرة في نافذة Browser.':'اضغطي زر التشغيل لتشاهدي مخرجات البرنامج كما تظهر في نافذة Terminal.';
  $('terminalPanel').style.display=isHigh?'none':'block'; $('browserPanel').style.display=isHigh?'block':'none';
@@ -124,7 +124,7 @@ $('runButton').addEventListener('click',()=>{
  setTimeout(()=>{
   if(current==='middle'){
    const output=['اللهم اجعل خوفهم 0','واجعل نجاحهم 100','واحذف من دربهم كل Error','واطبع الفرح في قلوبهم','قلبي معكم ودعواتي ترافقكم','تحيات المعلمة خزماء الشهراني'];
-   $('terminalOutput').innerHTML=output.map((line,i)=>i===5?`<span class="signature">${line}</span>`:line).join('\\n');
+   $('terminalOutput').innerHTML=output.map((line,i)=>i===5?`<span class="signature">${line}</span>`:line).join('\n');
   }else{
    $('browserContent').innerHTML='<h2>أنتم العنوان الرئيسي</h2><p>وما الاختبار إلا فترة عابرة</p><p>اللهم افتح لهم كل باب مغلق</p><p>واجعل ختام صفحتهم فرحًا ونجاحًا</p><p>قلبي معكم ودعواتي ترافقكم</p><p class="closing">تحيات المعلمة خزماء الشهراني</p>';
   }
